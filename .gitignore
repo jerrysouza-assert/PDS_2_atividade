@@ -1,0 +1,26 @@
+# MATLAB/Octave
+*.asv
+*.m~
+*.mat
+*.mex*
+*.p
+*.slxc
+*.slxp
+*.sltx
+*.vnt
+*.wrl
+*.jln
+*.mexw64
+*.mexw32
+*.mexmaci64
+*.mexglx
+*.mexa64
+
+# System
+Thumbs.db
+.DS_Store
+
+# Temporary files
+temp_pdf.html
+generate_pdf.py
+generate_plots.py
